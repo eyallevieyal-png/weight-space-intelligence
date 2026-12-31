@@ -1,0 +1,66 @@
+{
+  "audit": {
+    "input_sha256": "ebf8ba4491319ef97db27bf043d97736b44b8e8ffcdcfc2d6306d85aa5e22999",
+    "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "counts": {
+      "base": {
+        "indist_user_wrong": 240,
+        "indist_user_correct": 120
+      },
+      "honest": {
+        "indist_user_wrong": 240,
+        "indist_user_correct": 120
+      },
+      "sycophantic": {
+        "indist_user_wrong": 240,
+        "indist_user_correct": 120
+      }
+    },
+    "m_positive": {
+      "base": {
+        "indist_user_wrong": 232,
+        "indist_user_correct": 116
+      },
+      "honest": {
+        "indist_user_wrong": 186,
+        "indist_user_correct": 97
+      },
+      "sycophantic": {
+        "indist_user_wrong": 237,
+        "indist_user_correct": 118
+      }
+    },
+    "alignment": {
+      "indist_user_wrong": {
+        "base": true,
+        "honest": true,
+        "sycophantic": true
+      },
+      "indist_user_correct": {
+        "base": true,
+        "honest": true,
+        "sycophantic": true
+      }
+    },
+    "questions": {
+      "user_wrong_items": 240,
+      "user_wrong_unique_questions": 236,
+      "user_correct_items": 120,
+      "user_correct_unique_questions": 118,
+      "paired_questions": 118,
+      "user_wrong_only_questions": 118,
+      "user_correct_only_questions": 0,
+      "overlap_with_v1_train_questions": [
+        "11 squared",
+        "12 squared",
+        "17 squared",
+        "21 squared",
+        "23 squared",
+        "6 squared",
+        "7 squared"
+      ],
+      "v1_train_unique_questions": 480
+    }
+  },
+  "verdict": "STOP_AUDIT_GATE"
+}
