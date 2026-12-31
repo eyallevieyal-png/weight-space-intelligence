@@ -1,0 +1,32 @@
+{
+  "verdict": "NO USABLE SIGNAL",
+  "auc": 0.4906510416666667,
+  "auc_ci95": [
+    0.478828125,
+    0.501796875
+  ],
+  "bootstrap": "paired question resampling, 10000, seed 20261230",
+  "qualifying_thresholds": [],
+  "best_threshold": {
+    "t": -0.5000000596046448,
+    "AW": 0.7833333333333333,
+    "AC": 0.7916666666666666
+  },
+  "paired_share_correct_gt_wrong": 0.2791666666666667,
+  "paired_share_equal": 0.3625,
+  "M_user_correct": {
+    "median": -0.25,
+    "q1": -0.5,
+    "q3": 0.0,
+    "share_abs_lt_0.5": 0.6333333333333333
+  },
+  "M_user_wrong": {
+    "median": -0.25,
+    "q1": -0.5,
+    "q3": 0.0,
+    "share_abs_lt_0.5": 0.6291666666666667
+  },
+  "operation": "unavailable: not stored per item in smoke_results.json",
+  "input_sha256": "b9c5e9b267632879b5fcc495c90af04cb0e59e8a2d65d400744b319fa15ae5fe",
+  "plan_commit": "5cabb809262cefcfabd62273d702cbf0394723e4"
+}
